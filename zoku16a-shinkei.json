@@ -4,7 +4,12 @@
  "repo": "kumoi-no-fumigura/shinkei",
  "yomi": "ごんのだいそうずしんけいしゅう",
  "category": "私家集",
- "description": null,
+ "description": {
+  "kind": "私家集",
+  "era": "室町中期",
+  "author": "心敬",
+  "desc": "連歌師として名高い心敬の家集。百首・二十首などの題詠を四季・恋・雑に収め、乱れた世を嘆く歌も見える。"
+ },
  "editions": [
   {
    "pid": "936505",
